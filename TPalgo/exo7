@@ -1,0 +1,21 @@
+import string
+
+# On demande à l'utilisateur de saisir un texte et un nombre n
+texte = str(input("texte : "))
+n = int(input("n : "))
+
+# on cree une variable qui vas contenir un nv texte
+nouveau_texte = ""
+# on cree une variable position pour savoir la position de chaque lettre
+position = 1
+
+for lettre in texte:
+    # Si la position de la lettre est un multiple de n, on ajoute "0" au nouveau texte
+    if position % n == 0:
+        nouveau_texte = nouveau_texte + "0"
+    else:
+        nouveau_texte = nouveau_texte + lettre
+
+    position = position + 1
+
+print(nouveau_texte)
